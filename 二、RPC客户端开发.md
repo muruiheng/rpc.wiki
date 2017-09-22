@@ -48,3 +48,5 @@ public class HttpClientDemo {
 	<bean id="proxy" class="rpc.client.proxy.RpcProxy">
 		<constructor-arg name="serviceDiscovery" ref="serviceDiscovery"/>
 	</bean>
+
+以上三步及可完成rpc服务调用
